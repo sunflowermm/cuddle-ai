@@ -1,0 +1,11 @@
+[package]
+name = "cuddle-ai-core"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "cuddle_ai_core"
+path = "src/lib.rs"
+
+[dependencies]
+
